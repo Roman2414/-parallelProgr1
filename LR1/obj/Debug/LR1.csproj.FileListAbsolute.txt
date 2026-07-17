@@ -1,0 +1,15 @@
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\bin\Debug\LR1.exe.config
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\bin\Debug\LR1.exe
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\bin\Debug\LR1.pdb
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\obj\Debug\LR1.csproj.AssemblyReference.cache
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\obj\Debug\LR1.csproj.CoreCompileInputs.cache
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\obj\Debug\LR1.exe
+C:\Users\Do_Bronx1\Desktop\LR1\LR1\obj\Debug\LR1.pdb
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\bin\Debug\LR1.exe.config
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\bin\Debug\LR1.exe
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\bin\Debug\LR1.pdb
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\obj\Debug\LR1.csproj.AssemblyReference.cache
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\obj\Debug\LR1.exe.config
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\obj\Debug\LR1.csproj.CoreCompileInputs.cache
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\obj\Debug\LR1.exe
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР1\LR1\LR1\obj\Debug\LR1.pdb
